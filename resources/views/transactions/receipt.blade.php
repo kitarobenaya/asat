@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <title>Receipt {{ $transaction->ticket_number }}</title>
-    {{-- <style>
+    <style>
         * {
             margin: 0; 
             padding: 0; 
@@ -73,7 +73,7 @@
             font-size: 10px; 
             color: #999; 
         }
-    </style> --}}
+    </style>
 </head>
 <body>
     <div class="header">
